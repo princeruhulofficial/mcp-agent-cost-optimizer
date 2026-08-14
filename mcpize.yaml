@@ -1,0 +1,28 @@
+name: mcp-agent-cost-optimizer
+slug: mcp-agent-cost-optimizer
+version: 0.1.0
+description: Calculate exact LLM/agent costs, ROI vs human, and optimization suggestions with high-precision math. Zero external APIs.
+transport: http
+language: python
+entry: src/server.py
+secrets: []
+pricing:
+  free:
+    calls_per_day: 50
+  pro:
+    price_usd: 19
+    calls_per_day: 500
+  team:
+    price_usd: 49
+    calls_per_day: 2000
+categories:
+  - ai-infrastructure
+  - computation
+  - finance
+  - agents
+keywords:
+  - agent cost
+  - llm pricing
+  - roi calculator
+  - token cost
+  - agent economics
